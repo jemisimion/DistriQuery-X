@@ -1,0 +1,501 @@
+seller_id,seller_name,city,state,seller_rating,seller_type
+1,Pathak-Borra,Hyderabad,Telangana,3.16,Business
+2,Sheth and Sons,Mumbai,Maharashtra,4.95,Enterprise
+3,De Ltd,Bengaluru,Karnataka,2.76,Individual
+4,Guha LLC,Hyderabad,Telangana,2.66,Business
+5,Amble-Rau,Chennai,Tamil Nadu,4.13,Enterprise
+6,Char Ltd,Coimbatore,Tamil Nadu,4.38,Individual
+7,Chad LLC,Mumbai,Maharashtra,4.63,Individual
+8,Kanda-Biswas,Pune,Maharashtra,3.84,Business
+9,"Varty, Bhat and Menon",Coimbatore,Tamil Nadu,3.31,Business
+10,"Mukhopadhyay, Bath and Dhillon",Kolkata,West Bengal,4.0,Enterprise
+11,Bir Ltd,Chennai,Tamil Nadu,3.96,Business
+12,Joshi-Dhar,Delhi,Delhi,4.04,Enterprise
+13,"Karan, Golla and Sethi",Chennai,Tamil Nadu,4.68,Individual
+14,"Sharma, Muni and Dube",Bengaluru,Karnataka,4.1,Business
+15,"Trivedi, Salvi and Chakrabarti",Hyderabad,Telangana,3.39,Enterprise
+16,Purohit-Madan,Hyderabad,Telangana,3.16,Business
+17,Jani Inc,Ahmedabad,Gujarat,4.53,Individual
+18,"Chowdhury, Garde and Raman",Bengaluru,Karnataka,4.55,Business
+19,Chokshi-Rana,Pune,Maharashtra,4.88,Individual
+20,Chana-Badal,Coimbatore,Tamil Nadu,3.58,Individual
+21,"Sengupta, Varughese and Subramanian",Ahmedabad,Gujarat,3.3,Individual
+22,Gopal-Sidhu,Delhi,Delhi,3.77,Individual
+23,Toor-Kata,Coimbatore,Tamil Nadu,3.39,Business
+24,"Tara, Luthra and Zacharia",Mumbai,Maharashtra,3.63,Individual
+25,Iyer Group,Ahmedabad,Gujarat,4.78,Enterprise
+26,"Bandi, Tripathi and Basak",Madurai,Tamil Nadu,4.16,Individual
+27,"Bhasin, Kota and Dixit",Coimbatore,Tamil Nadu,3.77,Enterprise
+28,Madan-Soman,Bengaluru,Karnataka,4.28,Individual
+29,More LLC,Ahmedabad,Gujarat,4.57,Business
+30,Misra Ltd,Kolkata,West Bengal,3.42,Enterprise
+31,"Nori, Krish and Dhingra",Hyderabad,Telangana,4.11,Individual
+32,Srinivasan and Sons,Bengaluru,Karnataka,2.94,Individual
+33,Ramachandran-Sandhu,Pune,Maharashtra,4.64,Enterprise
+34,Apte-Wable,Mumbai,Maharashtra,2.67,Business
+35,Mitra PLC,Hyderabad,Telangana,3.84,Enterprise
+36,Sridhar-Venkataraman,Pune,Maharashtra,4.49,Individual
+37,Chauhan-Goel,Delhi,Delhi,4.78,Business
+38,"Pathak, Ray and Magar",Hyderabad,Telangana,4.49,Business
+39,Tailor-Iyengar,Hyderabad,Telangana,3.47,Enterprise
+40,Sodhi and Sons,Coimbatore,Tamil Nadu,3.36,Enterprise
+41,Samra and Sons,Ahmedabad,Gujarat,3.39,Business
+42,Chaudhry-Shankar,Coimbatore,Tamil Nadu,4.8,Business
+43,Boase Ltd,Hyderabad,Telangana,4.35,Enterprise
+44,Chatterjee-Doshi,Coimbatore,Tamil Nadu,3.56,Business
+45,Yogi Group,Chennai,Tamil Nadu,3.34,Individual
+46,Ramachandran-Ray,Madurai,Tamil Nadu,2.69,Enterprise
+47,"Bail, Sood and Khatri",Coimbatore,Tamil Nadu,3.51,Enterprise
+48,Thaker-Narang,Coimbatore,Tamil Nadu,4.11,Business
+49,"Rout, Saha and Gole",Coimbatore,Tamil Nadu,3.07,Business
+50,Nayar PLC,Hyderabad,Telangana,4.17,Business
+51,Sem-Suri,Chennai,Tamil Nadu,4.26,Business
+52,Ramaswamy-Mitter,Kolkata,West Bengal,3.01,Business
+53,"Saha, Bhat and Upadhyay",Delhi,Delhi,3.22,Enterprise
+54,Varty-Agarwal,Madurai,Tamil Nadu,3.98,Enterprise
+55,Tak-Dalal,Madurai,Tamil Nadu,3.84,Business
+56,Majumdar-Dyal,Bengaluru,Karnataka,4.93,Individual
+57,Brar and Sons,Madurai,Tamil Nadu,3.56,Enterprise
+58,Seth-Kashyap,Mumbai,Maharashtra,4.92,Enterprise
+59,Kunda LLC,Chennai,Tamil Nadu,3.94,Enterprise
+60,Patla-Balakrishnan,Ahmedabad,Gujarat,3.46,Individual
+61,Rai PLC,Coimbatore,Tamil Nadu,3.89,Individual
+62,Mittal Inc,Pune,Maharashtra,3.44,Business
+63,Mander-Vig,Coimbatore,Tamil Nadu,4.0,Business
+64,"Khatri, Gaba and Natt",Pune,Maharashtra,3.53,Individual
+65,"Barad, Thakur and Wali",Chennai,Tamil Nadu,2.85,Business
+66,Mody and Sons,Pune,Maharashtra,4.79,Business
+67,"Kaur, Pathak and Gade",Madurai,Tamil Nadu,4.53,Individual
+68,"Subramaniam, Peri and Shroff",Madurai,Tamil Nadu,4.48,Individual
+69,Bora-Seshadri,Madurai,Tamil Nadu,4.2,Individual
+70,Sheth-Dave,Hyderabad,Telangana,4.03,Enterprise
+71,"Dave, Kurian and Raghavan",Chennai,Tamil Nadu,2.68,Individual
+72,Lad PLC,Delhi,Delhi,4.93,Enterprise
+73,Srinivas LLC,Bengaluru,Karnataka,4.73,Business
+74,"Goel, Bains and Rajan",Mumbai,Maharashtra,4.04,Individual
+75,"Vig, Srinivasan and Kapur",Coimbatore,Tamil Nadu,3.69,Business
+76,Chaudhuri Ltd,Ahmedabad,Gujarat,2.68,Individual
+77,Patil PLC,Hyderabad,Telangana,3.19,Business
+78,Raja PLC,Coimbatore,Tamil Nadu,3.19,Individual
+79,"Joshi, Khare and Sethi",Ahmedabad,Gujarat,2.91,Individual
+80,"Kala, Desai and Bhagat",Mumbai,Maharashtra,2.66,Business
+81,Shankar-Khare,Pune,Maharashtra,4.77,Business
+82,Raja LLC,Hyderabad,Telangana,2.85,Business
+83,"Anne, Hegde and Ratti",Chennai,Tamil Nadu,2.78,Business
+84,"Sankar, Ravel and Mital",Bengaluru,Karnataka,3.72,Individual
+85,Sama-Borra,Pune,Maharashtra,3.05,Enterprise
+86,"Nayar, Guha and Dash",Ahmedabad,Gujarat,4.46,Business
+87,"Padmanabhan, Bedi and Banik",Pune,Maharashtra,4.73,Enterprise
+88,Bali Inc,Mumbai,Maharashtra,3.39,Individual
+89,Patla Ltd,Madurai,Tamil Nadu,3.71,Business
+90,Sawhney-Dasgupta,Pune,Maharashtra,4.63,Business
+91,Dhar-Halder,Coimbatore,Tamil Nadu,3.25,Individual
+92,"Sundaram, Deo and Rana",Chennai,Tamil Nadu,3.04,Enterprise
+93,Wagle Group,Mumbai,Maharashtra,2.51,Individual
+94,Tandon-Jayaraman,Mumbai,Maharashtra,3.36,Enterprise
+95,Munshi-Agate,Bengaluru,Karnataka,4.58,Business
+96,Solanki PLC,Hyderabad,Telangana,4.81,Business
+97,Majumdar-Bandi,Kolkata,West Bengal,3.5,Individual
+98,Doctor-Singhal,Madurai,Tamil Nadu,3.83,Enterprise
+99,Parmer and Sons,Bengaluru,Karnataka,3.93,Business
+100,Thakkar-Mani,Delhi,Delhi,4.39,Individual
+101,"Bansal, Borah and Puri",Coimbatore,Tamil Nadu,3.13,Business
+102,Bhandari-Sharma,Hyderabad,Telangana,3.44,Enterprise
+103,Deol and Sons,Coimbatore,Tamil Nadu,3.43,Business
+104,"Upadhyay, Tara and Keer",Hyderabad,Telangana,3.95,Individual
+105,"Srinivas, Luthra and Misra",Madurai,Tamil Nadu,3.39,Individual
+106,"Mani, Som and Pall",Hyderabad,Telangana,4.24,Enterprise
+107,"Lal, Savant and Chahal",Delhi,Delhi,3.81,Business
+108,"Deo, Ganesan and Sampath",Ahmedabad,Gujarat,4.56,Individual
+109,Gour-Nazareth,Coimbatore,Tamil Nadu,2.84,Enterprise
+110,Agarwal-Mand,Chennai,Tamil Nadu,3.22,Enterprise
+111,Khurana-Mann,Mumbai,Maharashtra,3.21,Business
+112,Konda-Balay,Delhi,Delhi,4.13,Business
+113,Rama Group,Coimbatore,Tamil Nadu,3.78,Individual
+114,Doctor-Nigam,Kolkata,West Bengal,4.51,Enterprise
+115,Munshi-Sengupta,Chennai,Tamil Nadu,2.65,Enterprise
+116,"Mani, Palla and Chanda",Kolkata,West Bengal,3.7,Individual
+117,Koshy-Sundaram,Coimbatore,Tamil Nadu,3.28,Enterprise
+118,"Kamdar, Kala and Shenoy",Coimbatore,Tamil Nadu,3.31,Individual
+119,"Samra, Shetty and Madan",Hyderabad,Telangana,3.07,Business
+120,"Savant, Rao and Naik",Kolkata,West Bengal,3.53,Enterprise
+121,Kumar-Choudhury,Coimbatore,Tamil Nadu,4.86,Individual
+122,"Kulkarni, Dass and Kapur",Delhi,Delhi,4.5,Individual
+123,Sarin-Natarajan,Kolkata,West Bengal,3.64,Individual
+124,"Toor, Gara and Shere",Ahmedabad,Gujarat,4.18,Enterprise
+125,Ganesh LLC,Kolkata,West Bengal,3.3,Business
+126,"Bakshi, Rajagopal and Chacko",Madurai,Tamil Nadu,3.33,Business
+127,"Sharma, Sabharwal and Raju",Chennai,Tamil Nadu,3.52,Enterprise
+128,Tiwari Inc,Chennai,Tamil Nadu,2.86,Business
+129,Cheema PLC,Ahmedabad,Gujarat,4.14,Individual
+130,Sood-Chadha,Coimbatore,Tamil Nadu,3.43,Business
+131,Gokhale LLC,Madurai,Tamil Nadu,4.27,Individual
+132,Pandit Ltd,Chennai,Tamil Nadu,3.51,Individual
+133,Rajagopal LLC,Madurai,Tamil Nadu,2.99,Individual
+134,Chhabra-Palan,Kolkata,West Bengal,3.58,Business
+135,Prabhu Inc,Mumbai,Maharashtra,4.77,Individual
+136,Dash and Sons,Mumbai,Maharashtra,4.79,Individual
+137,Sen-Devan,Madurai,Tamil Nadu,3.22,Individual
+138,Dua Inc,Coimbatore,Tamil Nadu,3.22,Individual
+139,Tella-Dutta,Chennai,Tamil Nadu,3.51,Business
+140,Sem Inc,Chennai,Tamil Nadu,2.76,Individual
+141,Reddy Inc,Hyderabad,Telangana,3.3,Enterprise
+142,Rege-Ramachandran,Ahmedabad,Gujarat,2.85,Individual
+143,Sant-Kala,Pune,Maharashtra,3.56,Individual
+144,Ben-Zacharia,Bengaluru,Karnataka,4.62,Enterprise
+145,Barman-Ben,Madurai,Tamil Nadu,2.82,Individual
+146,Kohli-Mand,Hyderabad,Telangana,2.59,Business
+147,"Gade, Banerjee and Som",Bengaluru,Karnataka,4.67,Enterprise
+148,"Shankar, De and Gala",Madurai,Tamil Nadu,2.96,Individual
+149,Memon Ltd,Chennai,Tamil Nadu,3.43,Individual
+150,Varghese-Sundaram,Chennai,Tamil Nadu,2.74,Enterprise
+151,"Krishnamurthy, Karan and Gole",Ahmedabad,Gujarat,4.39,Individual
+152,"Wali, Panchal and Chadha",Coimbatore,Tamil Nadu,4.4,Business
+153,Kakar-Vora,Kolkata,West Bengal,3.27,Individual
+154,Mitter Group,Ahmedabad,Gujarat,2.75,Individual
+155,"Venkataraman, Bobal and Kashyap",Madurai,Tamil Nadu,3.41,Enterprise
+156,Acharya-Kunda,Pune,Maharashtra,4.89,Individual
+157,Brar-Krishnan,Bengaluru,Karnataka,2.9,Enterprise
+158,Golla-Varughese,Ahmedabad,Gujarat,3.14,Business
+159,Shetty Inc,Hyderabad,Telangana,3.33,Individual
+160,Dhingra Group,Hyderabad,Telangana,2.96,Business
+161,Sarna-Brahmbhatt,Hyderabad,Telangana,4.43,Business
+162,Edwin PLC,Ahmedabad,Gujarat,3.61,Individual
+163,Mitra-Lanka,Madurai,Tamil Nadu,3.16,Enterprise
+164,Mohan-Nair,Pune,Maharashtra,3.57,Business
+165,"Goda, Gokhale and Sarna",Madurai,Tamil Nadu,4.36,Enterprise
+166,"Ganesh, Manda and Kunda",Ahmedabad,Gujarat,4.88,Individual
+167,Jani-Parmer,Pune,Maharashtra,4.38,Enterprise
+168,"Bumb, Sathe and Yogi",Delhi,Delhi,4.06,Individual
+169,Pathak Ltd,Hyderabad,Telangana,4.15,Enterprise
+170,"Nadig, Gokhale and Anand",Mumbai,Maharashtra,2.94,Business
+171,"Choudhury, Halder and Bir",Bengaluru,Karnataka,3.39,Individual
+172,Narang-Jha,Mumbai,Maharashtra,4.22,Business
+173,Misra and Sons,Pune,Maharashtra,3.43,Business
+174,"Gole, Dhawan and Pathak",Ahmedabad,Gujarat,4.62,Business
+175,Sachdev-Dyal,Delhi,Delhi,4.41,Business
+176,"Nanda, Yadav and Tata",Madurai,Tamil Nadu,3.42,Individual
+177,Talwar-Chahal,Kolkata,West Bengal,2.65,Business
+178,Kata-Ray,Pune,Maharashtra,3.25,Business
+179,Barman and Sons,Delhi,Delhi,4.46,Business
+180,"Shere, Walla and Barad",Bengaluru,Karnataka,3.12,Enterprise
+181,"Kar, Rana and Sathe",Mumbai,Maharashtra,2.9,Business
+182,"Thakur, Patil and Dhawan",Hyderabad,Telangana,4.81,Business
+183,Anand Inc,Pune,Maharashtra,4.3,Enterprise
+184,Pingle Group,Bengaluru,Karnataka,3.35,Enterprise
+185,Biswas PLC,Ahmedabad,Gujarat,4.25,Enterprise
+186,Handa-Bhat,Pune,Maharashtra,2.82,Enterprise
+187,Mukherjee and Sons,Ahmedabad,Gujarat,3.88,Business
+188,"Bir, Palan and Andra",Bengaluru,Karnataka,2.89,Individual
+189,"Agarwal, Madan and Patel",Pune,Maharashtra,3.73,Enterprise
+190,"Aurora, Mahajan and Bhargava",Madurai,Tamil Nadu,3.24,Business
+191,"Gulati, Bajwa and Nazareth",Delhi,Delhi,2.7,Enterprise
+192,Patla-Narayanan,Delhi,Delhi,4.66,Enterprise
+193,"Chowdhury, Malhotra and Raja",Pune,Maharashtra,4.88,Enterprise
+194,Ray-Kaul,Kolkata,West Bengal,4.83,Business
+195,"Manda, Sankaran and Vig",Hyderabad,Telangana,3.03,Enterprise
+196,Nayar LLC,Hyderabad,Telangana,3.53,Business
+197,"Halder, Kale and Mall",Kolkata,West Bengal,4.37,Individual
+198,"Lad, Deol and Bhatia",Ahmedabad,Gujarat,2.57,Individual
+199,Kumar-Sama,Pune,Maharashtra,4.33,Individual
+200,Nazareth PLC,Hyderabad,Telangana,3.91,Enterprise
+201,Sarma-Bora,Bengaluru,Karnataka,4.04,Enterprise
+202,"Tara, Bava and Dayal",Coimbatore,Tamil Nadu,3.54,Business
+203,"Bhatnagar, Puri and Chada",Bengaluru,Karnataka,4.18,Enterprise
+204,Kara LLC,Coimbatore,Tamil Nadu,2.75,Enterprise
+205,Mukhopadhyay-Mody,Bengaluru,Karnataka,4.24,Individual
+206,Savant-Banik,Chennai,Tamil Nadu,3.11,Business
+207,Bora-Misra,Bengaluru,Karnataka,3.68,Business
+208,Mittal Ltd,Chennai,Tamil Nadu,3.68,Individual
+209,Bail Group,Chennai,Tamil Nadu,4.86,Business
+210,Aggarwal-Prashad,Kolkata,West Bengal,4.03,Business
+211,"Parekh, Sarma and Mangat",Kolkata,West Bengal,4.76,Individual
+212,"Som, Dutt and Verma",Kolkata,West Bengal,4.74,Business
+213,Peri-Sandhu,Hyderabad,Telangana,3.93,Individual
+214,Pillay-Bhatnagar,Madurai,Tamil Nadu,4.95,Business
+215,Keer-Sampath,Pune,Maharashtra,4.46,Enterprise
+216,Bhatti Inc,Hyderabad,Telangana,4.46,Business
+217,Nayar LLC,Pune,Maharashtra,2.96,Enterprise
+218,"Bora, Golla and Johal",Hyderabad,Telangana,4.6,Enterprise
+219,Kunda-Bath,Ahmedabad,Gujarat,4.98,Enterprise
+220,Mistry and Sons,Madurai,Tamil Nadu,3.47,Enterprise
+221,"Luthra, Loyal and Kala",Hyderabad,Telangana,3.36,Business
+222,Mammen-Parekh,Bengaluru,Karnataka,4.79,Individual
+223,Karpe-Varty,Ahmedabad,Gujarat,2.77,Individual
+224,Madan-Bajaj,Ahmedabad,Gujarat,4.65,Enterprise
+225,Patla-Shankar,Hyderabad,Telangana,2.53,Business
+226,"Kaur, Mody and Gola",Ahmedabad,Gujarat,3.16,Enterprise
+227,Narain and Sons,Coimbatore,Tamil Nadu,4.98,Individual
+228,Dhar-Mander,Madurai,Tamil Nadu,4.11,Enterprise
+229,"Kohli, Lata and Dhawan",Pune,Maharashtra,4.3,Enterprise
+230,Gola-Khalsa,Delhi,Delhi,2.72,Business
+231,Patel-Sagar,Delhi,Delhi,4.97,Individual
+232,Ram-Toor,Pune,Maharashtra,4.2,Enterprise
+233,"Gill, Sahni and Sant",Bengaluru,Karnataka,3.05,Individual
+234,Naidu-Jain,Ahmedabad,Gujarat,2.78,Individual
+235,"Saran, Shenoy and Cheema",Pune,Maharashtra,2.77,Business
+236,"Baria, Dave and Mannan",Ahmedabad,Gujarat,2.57,Business
+237,"Chakrabarti, Rajagopalan and Bumb",Bengaluru,Karnataka,3.92,Business
+238,"Sarkar, Seth and Sama",Ahmedabad,Gujarat,2.58,Individual
+239,Patla PLC,Bengaluru,Karnataka,3.07,Business
+240,Soman-Vala,Hyderabad,Telangana,3.04,Enterprise
+241,Ganesan-Sharaf,Pune,Maharashtra,4.58,Enterprise
+242,"Deo, Raja and Krishnamurthy",Bengaluru,Karnataka,4.89,Business
+243,Chanda Group,Kolkata,West Bengal,4.49,Business
+244,Nagi-Krishnamurthy,Chennai,Tamil Nadu,4.56,Enterprise
+245,Palla LLC,Hyderabad,Telangana,2.72,Individual
+246,"Chandran, Sheth and Ahuja",Coimbatore,Tamil Nadu,4.66,Business
+247,Iyengar Inc,Ahmedabad,Gujarat,3.04,Individual
+248,Kapadia LLC,Hyderabad,Telangana,4.77,Individual
+249,Bains-Varughese,Coimbatore,Tamil Nadu,3.5,Business
+250,Dugar and Sons,Ahmedabad,Gujarat,4.14,Enterprise
+251,Kapur-Gola,Coimbatore,Tamil Nadu,4.43,Individual
+252,Malhotra Ltd,Hyderabad,Telangana,4.14,Individual
+253,Bains PLC,Chennai,Tamil Nadu,2.88,Enterprise
+254,Jhaveri LLC,Pune,Maharashtra,4.63,Individual
+255,Kibe LLC,Pune,Maharashtra,4.79,Individual
+256,Lall-Nadig,Coimbatore,Tamil Nadu,4.69,Enterprise
+257,Borah Ltd,Chennai,Tamil Nadu,3.12,Individual
+258,Natt LLC,Coimbatore,Tamil Nadu,4.89,Individual
+259,Ratti Inc,Hyderabad,Telangana,3.75,Enterprise
+260,Sem Ltd,Mumbai,Maharashtra,3.26,Business
+261,"Chacko, Sunder and Bakshi",Madurai,Tamil Nadu,4.99,Individual
+262,Keer LLC,Mumbai,Maharashtra,2.99,Business
+263,Ganguly PLC,Chennai,Tamil Nadu,4.24,Enterprise
+264,"Dhingra, Saxena and Apte",Coimbatore,Tamil Nadu,3.71,Enterprise
+265,"Nadig, Handa and Kalla",Coimbatore,Tamil Nadu,3.01,Enterprise
+266,Srinivasan PLC,Pune,Maharashtra,2.65,Business
+267,"Batra, Dutta and Karpe",Delhi,Delhi,2.75,Enterprise
+268,"Balay, Majumdar and Palla",Coimbatore,Tamil Nadu,4.48,Individual
+269,"Rau, Sehgal and Baria",Bengaluru,Karnataka,4.69,Enterprise
+270,"Memon, Hayer and Nair",Coimbatore,Tamil Nadu,3.96,Business
+271,Gupta-Tella,Chennai,Tamil Nadu,4.99,Business
+272,Peri-Raj,Delhi,Delhi,4.17,Individual
+273,"Bora, Brar and Bava",Madurai,Tamil Nadu,4.93,Enterprise
+274,"Srivastava, Tata and Ahuja",Kolkata,West Bengal,4.51,Individual
+275,Balasubramanian Group,Hyderabad,Telangana,2.73,Individual
+276,Hora-Rana,Kolkata,West Bengal,3.65,Enterprise
+277,Lala-Bhat,Hyderabad,Telangana,3.29,Business
+278,Nayar PLC,Coimbatore,Tamil Nadu,4.43,Enterprise
+279,Kalita-Bains,Bengaluru,Karnataka,4.92,Business
+280,Taneja and Sons,Kolkata,West Bengal,3.42,Business
+281,Ratta Ltd,Hyderabad,Telangana,4.65,Individual
+282,"Buch, Chatterjee and Goyal",Ahmedabad,Gujarat,2.68,Enterprise
+283,"Kalla, Behl and Mangat",Coimbatore,Tamil Nadu,2.59,Enterprise
+284,"Mann, Khare and Bala",Delhi,Delhi,3.25,Individual
+285,"Bhatti, Rege and Bail",Pune,Maharashtra,2.81,Enterprise
+286,Parmar LLC,Hyderabad,Telangana,2.92,Enterprise
+287,Pal-Badal,Madurai,Tamil Nadu,2.8,Business
+288,Pai Ltd,Chennai,Tamil Nadu,2.69,Individual
+289,Kala-Sarma,Coimbatore,Tamil Nadu,4.8,Individual
+290,"Muni, Yogi and Madan",Mumbai,Maharashtra,2.63,Enterprise
+291,Agrawal Ltd,Pune,Maharashtra,4.91,Individual
+292,Sharaf Ltd,Pune,Maharashtra,2.67,Enterprise
+293,Naik-D’Alia,Hyderabad,Telangana,4.54,Business
+294,"Kale, Char and Roy",Madurai,Tamil Nadu,5.0,Individual
+295,Kala Group,Delhi,Delhi,4.35,Individual
+296,Morar-Hora,Chennai,Tamil Nadu,2.85,Business
+297,Ganesh-Deshpande,Hyderabad,Telangana,3.72,Individual
+298,"Natarajan, Bala and Prabhu",Delhi,Delhi,3.96,Enterprise
+299,Puri-Panchal,Ahmedabad,Gujarat,3.19,Enterprise
+300,"Badami, Toor and Varty",Mumbai,Maharashtra,3.56,Enterprise
+301,"Shroff, Bhardwaj and Raj",Hyderabad,Telangana,3.77,Enterprise
+302,Raja-Lanka,Bengaluru,Karnataka,4.95,Individual
+303,Saini-Sood,Mumbai,Maharashtra,2.76,Enterprise
+304,Narang Inc,Mumbai,Maharashtra,3.58,Business
+305,Kara-Biswas,Pune,Maharashtra,3.02,Business
+306,Nair-Vohra,Kolkata,West Bengal,3.24,Individual
+307,Walla Inc,Madurai,Tamil Nadu,3.62,Enterprise
+308,"Agrawal, Kanda and Sama",Coimbatore,Tamil Nadu,3.64,Business
+309,Goel-Som,Pune,Maharashtra,2.83,Enterprise
+310,Puri Group,Mumbai,Maharashtra,3.51,Individual
+311,Konda Inc,Hyderabad,Telangana,3.46,Individual
+312,"Biswas, Borde and Shah",Delhi,Delhi,2.56,Individual
+313,"Khare, Samra and Dalal",Coimbatore,Tamil Nadu,3.24,Enterprise
+314,Kaur LLC,Hyderabad,Telangana,2.78,Individual
+315,Prashad Inc,Chennai,Tamil Nadu,4.97,Business
+316,"Brar, Maharaj and Yohannan",Kolkata,West Bengal,4.12,Business
+317,Rau-Mukhopadhyay,Madurai,Tamil Nadu,3.15,Enterprise
+318,Johal and Sons,Kolkata,West Bengal,3.61,Individual
+319,Bhakta and Sons,Chennai,Tamil Nadu,2.51,Enterprise
+320,"Sinha, Tella and Kari",Pune,Maharashtra,3.52,Enterprise
+321,"Kar, Koshy and Parikh",Chennai,Tamil Nadu,4.18,Individual
+322,Kannan-Chacko,Delhi,Delhi,2.84,Individual
+323,Sahota and Sons,Chennai,Tamil Nadu,3.68,Individual
+324,"Ravi, Mitter and Saxena",Bengaluru,Karnataka,3.75,Individual
+325,"Sangha, Mistry and Rastogi",Coimbatore,Tamil Nadu,3.38,Enterprise
+326,Rout-Karnik,Madurai,Tamil Nadu,2.85,Individual
+327,Bobal-Sampath,Kolkata,West Bengal,2.87,Individual
+328,Mohan PLC,Kolkata,West Bengal,2.89,Individual
+329,Borra Inc,Kolkata,West Bengal,3.19,Business
+330,"Dubey, Kamdar and Prabhu",Madurai,Tamil Nadu,3.82,Business
+331,Gaba-Dayal,Ahmedabad,Gujarat,3.98,Business
+332,Sahota-Butala,Chennai,Tamil Nadu,2.5,Individual
+333,"Joshi, Padmanabhan and Nazareth",Chennai,Tamil Nadu,4.32,Enterprise
+334,Lad-Chad,Hyderabad,Telangana,3.63,Individual
+335,Doctor-Srivastava,Bengaluru,Karnataka,3.43,Individual
+336,Chacko Group,Coimbatore,Tamil Nadu,4.84,Business
+337,Pillay PLC,Chennai,Tamil Nadu,4.57,Business
+338,"Divan, Dani and Sen",Bengaluru,Karnataka,3.3,Business
+339,"Rout, Warrior and Ramanathan",Madurai,Tamil Nadu,2.91,Enterprise
+340,Murty Group,Kolkata,West Bengal,3.98,Individual
+341,Jain PLC,Pune,Maharashtra,3.22,Enterprise
+342,Balan-Bawa,Mumbai,Maharashtra,4.89,Enterprise
+343,Chana PLC,Chennai,Tamil Nadu,4.0,Business
+344,Walla-Bahl,Kolkata,West Bengal,3.1,Individual
+345,Bal Group,Kolkata,West Bengal,2.54,Individual
+346,Mutti Ltd,Chennai,Tamil Nadu,4.74,Individual
+347,Singh-Bhasin,Ahmedabad,Gujarat,3.22,Enterprise
+348,Pradhan Inc,Mumbai,Maharashtra,3.11,Individual
+349,Narain-Brar,Ahmedabad,Gujarat,3.33,Individual
+350,"Peri, Ganguly and Gokhale",Kolkata,West Bengal,4.4,Individual
+351,"Das, Thaker and Vala",Hyderabad,Telangana,3.22,Enterprise
+352,"Khalsa, Mistry and Bassi",Pune,Maharashtra,4.5,Business
+353,Sharma Ltd,Madurai,Tamil Nadu,3.88,Individual
+354,Cherian-Menon,Coimbatore,Tamil Nadu,4.1,Enterprise
+355,"Sachdev, Kibe and Oak",Kolkata,West Bengal,4.82,Individual
+356,"Seth, Chahal and Sarna",Chennai,Tamil Nadu,3.46,Business
+357,Saini-Dara,Delhi,Delhi,4.95,Enterprise
+358,Wali-Aurora,Chennai,Tamil Nadu,4.18,Individual
+359,Kashyap-Swamy,Delhi,Delhi,3.9,Individual
+360,Vala-Vyas,Madurai,Tamil Nadu,2.74,Enterprise
+361,"Malhotra, Loyal and Babu",Ahmedabad,Gujarat,4.31,Enterprise
+362,Bail and Sons,Delhi,Delhi,3.13,Individual
+363,Reddy-Dalal,Pune,Maharashtra,3.99,Individual
+364,"Patla, Comar and Badami",Mumbai,Maharashtra,4.54,Enterprise
+365,"Suri, Soman and Yadav",Mumbai,Maharashtra,4.89,Business
+366,Bhasin-Murthy,Mumbai,Maharashtra,3.98,Business
+367,"Parmar, Varkey and Kothari",Chennai,Tamil Nadu,3.86,Business
+368,"Khosla, Saran and Chad",Madurai,Tamil Nadu,3.94,Enterprise
+369,"Master, Kuruvilla and Singh",Chennai,Tamil Nadu,4.59,Enterprise
+370,Wagle-Vora,Pune,Maharashtra,3.92,Individual
+371,Swamy-Gola,Hyderabad,Telangana,3.4,Individual
+372,Deo-Lal,Kolkata,West Bengal,4.02,Enterprise
+373,"Narayan, Murty and Chanda",Pune,Maharashtra,2.54,Individual
+374,"Hora, Loke and Uppal",Chennai,Tamil Nadu,3.47,Business
+375,"Sankar, Handa and Chopra",Delhi,Delhi,3.1,Business
+376,Acharya-Vala,Hyderabad,Telangana,3.43,Individual
+377,Wadhwa PLC,Coimbatore,Tamil Nadu,3.5,Individual
+378,"Kumer, Purohit and Handa",Delhi,Delhi,3.54,Individual
+379,"Palan, Mody and Rau",Pune,Maharashtra,4.16,Individual
+380,Mutti LLC,Hyderabad,Telangana,3.97,Enterprise
+381,Subramaniam PLC,Chennai,Tamil Nadu,2.85,Individual
+382,"Sridhar, Ramanathan and Kapadia",Chennai,Tamil Nadu,3.78,Individual
+383,Nath PLC,Delhi,Delhi,4.31,Enterprise
+384,Swaminathan Ltd,Ahmedabad,Gujarat,2.9,Enterprise
+385,Thakur PLC,Pune,Maharashtra,3.24,Business
+386,Kata PLC,Delhi,Delhi,4.43,Business
+387,"Saraf, Nori and Bose",Madurai,Tamil Nadu,3.31,Individual
+388,Bhatti and Sons,Kolkata,West Bengal,3.2,Individual
+389,Sarin and Sons,Bengaluru,Karnataka,4.36,Business
+390,Dani Inc,Madurai,Tamil Nadu,3.03,Enterprise
+391,Mane-Mander,Chennai,Tamil Nadu,4.42,Business
+392,Bal and Sons,Coimbatore,Tamil Nadu,3.64,Individual
+393,Lal Ltd,Hyderabad,Telangana,2.78,Business
+394,Dhaliwal-Sarraf,Mumbai,Maharashtra,3.12,Business
+395,Wadhwa-Vyas,Ahmedabad,Gujarat,2.77,Enterprise
+396,Bhatt-Hayre,Mumbai,Maharashtra,3.29,Business
+397,Kota PLC,Ahmedabad,Gujarat,4.82,Business
+398,Kota-Bajwa,Madurai,Tamil Nadu,4.59,Enterprise
+399,"Pal, Murthy and Rastogi",Pune,Maharashtra,2.54,Business
+400,Krishna PLC,Madurai,Tamil Nadu,3.42,Individual
+401,Lala-Sur,Bengaluru,Karnataka,4.99,Individual
+402,"Grover, Arora and Mohanty",Bengaluru,Karnataka,4.14,Enterprise
+403,"Ganesh, Parikh and Borah",Mumbai,Maharashtra,4.19,Business
+404,Dass PLC,Mumbai,Maharashtra,2.95,Individual
+405,Sawhney Group,Coimbatore,Tamil Nadu,3.31,Enterprise
+406,Memon Group,Madurai,Tamil Nadu,3.81,Individual
+407,"Srinivasan, Venkatesh and Kunda",Chennai,Tamil Nadu,3.2,Individual
+408,"Apte, Shankar and Natt",Ahmedabad,Gujarat,3.59,Individual
+409,Bora LLC,Ahmedabad,Gujarat,4.0,Business
+410,Krish-Kumer,Madurai,Tamil Nadu,2.75,Business
+411,Subramanian PLC,Madurai,Tamil Nadu,4.0,Individual
+412,"Sur, Malhotra and Kothari",Chennai,Tamil Nadu,3.26,Business
+413,Shah-Ranganathan,Delhi,Delhi,3.85,Individual
+414,"Dugal, Upadhyay and Tiwari",Coimbatore,Tamil Nadu,3.4,Individual
+415,Mutti PLC,Ahmedabad,Gujarat,2.94,Business
+416,Lad and Sons,Pune,Maharashtra,4.01,Business
+417,Uppal-Sangha,Chennai,Tamil Nadu,3.49,Individual
+418,"Rajagopal, Palla and Thakkar",Mumbai,Maharashtra,4.38,Individual
+419,Sur Group,Coimbatore,Tamil Nadu,4.6,Enterprise
+420,Patla Ltd,Madurai,Tamil Nadu,3.75,Business
+421,"Tandon, Parmer and Sem",Kolkata,West Bengal,4.45,Business
+422,Agate Ltd,Chennai,Tamil Nadu,2.96,Individual
+423,Tripathi Ltd,Pune,Maharashtra,2.74,Enterprise
+424,Memon LLC,Chennai,Tamil Nadu,2.77,Individual
+425,Tandon and Sons,Bengaluru,Karnataka,3.03,Enterprise
+426,"Dasgupta, Handa and Wable",Bengaluru,Karnataka,3.72,Business
+427,"Sharaf, Choudhary and Mall",Coimbatore,Tamil Nadu,4.01,Individual
+428,"Mangat, Gole and Deshpande",Chennai,Tamil Nadu,4.12,Individual
+429,"Sen, Soni and Mani",Ahmedabad,Gujarat,4.12,Business
+430,Varty-Bhatt,Coimbatore,Tamil Nadu,3.44,Individual
+431,Pradhan-Gole,Mumbai,Maharashtra,3.44,Enterprise
+432,"Sarma, Parmar and Saran",Hyderabad,Telangana,4.25,Individual
+433,Suri Inc,Kolkata,West Bengal,4.35,Business
+434,"Walia, Doctor and Basu",Ahmedabad,Gujarat,3.27,Enterprise
+435,"Lad, Mander and Parikh",Delhi,Delhi,3.95,Enterprise
+436,"Kala, Thakkar and Bassi",Madurai,Tamil Nadu,3.07,Business
+437,"Verma, Ram and Garg",Mumbai,Maharashtra,4.32,Individual
+438,"Bandi, Sheth and Vora",Madurai,Tamil Nadu,4.36,Individual
+439,"Amble, Magar and Bhat",Pune,Maharashtra,4.13,Business
+440,"Vasa, Vora and Kapoor",Delhi,Delhi,4.79,Enterprise
+441,"Bava, Samra and Murthy",Coimbatore,Tamil Nadu,3.21,Business
+442,"Iyengar, Khalsa and Puri",Hyderabad,Telangana,3.6,Business
+443,Dhingra LLC,Bengaluru,Karnataka,3.61,Enterprise
+444,Shah-Hari,Coimbatore,Tamil Nadu,4.04,Business
+445,"Raman, Master and Deshpande",Bengaluru,Karnataka,4.19,Enterprise
+446,Garde and Sons,Coimbatore,Tamil Nadu,4.8,Enterprise
+447,"Kulkarni, Sodhi and Chaudhari",Delhi,Delhi,4.94,Business
+448,Bhat-Solanki,Pune,Maharashtra,4.28,Business
+449,Saha-Dar,Chennai,Tamil Nadu,3.36,Enterprise
+450,Ghosh-Parekh,Delhi,Delhi,4.12,Business
+451,"Dutta, Arora and Ramachandran",Coimbatore,Tamil Nadu,2.81,Enterprise
+452,Deep-Korpal,Madurai,Tamil Nadu,3.88,Enterprise
+453,Mandal LLC,Mumbai,Maharashtra,3.69,Individual
+454,Kibe-Rege,Pune,Maharashtra,4.16,Enterprise
+455,Thaker-Choudhury,Ahmedabad,Gujarat,2.65,Individual
+456,"Gera, Ravi and Vasa",Bengaluru,Karnataka,2.67,Individual
+457,Sampath-Shukla,Pune,Maharashtra,3.7,Enterprise
+458,"Handa, Deep and Madan",Delhi,Delhi,2.56,Enterprise
+459,Sahota-Luthra,Delhi,Delhi,4.08,Individual
+460,Pal and Sons,Mumbai,Maharashtra,3.12,Individual
+461,Iyengar and Sons,Bengaluru,Karnataka,4.21,Individual
+462,"Bala, Vig and Sridhar",Kolkata,West Bengal,3.39,Individual
+463,Khurana-Choudhury,Coimbatore,Tamil Nadu,4.67,Business
+464,"Hayer, Bhavsar and Sule",Kolkata,West Bengal,4.3,Enterprise
+465,"Nigam, Choudhury and Sachdev",Kolkata,West Bengal,3.42,Individual
+466,Dash Ltd,Delhi,Delhi,2.71,Business
+467,Chacko Ltd,Madurai,Tamil Nadu,4.02,Individual
+468,Chakrabarti LLC,Chennai,Tamil Nadu,2.6,Enterprise
+469,"Arya, Lata and Barman",Bengaluru,Karnataka,3.63,Business
+470,"Karpe, Shukla and Hari",Bengaluru,Karnataka,3.92,Enterprise
+471,"Mistry, Dara and Khanna",Ahmedabad,Gujarat,4.77,Individual
+472,"Sood, Gole and Ramaswamy",Bengaluru,Karnataka,4.26,Individual
+473,Nagar Ltd,Bengaluru,Karnataka,2.86,Business
+474,Krishnan-Chowdhury,Mumbai,Maharashtra,4.0,Enterprise
+475,"Dhingra, Atwal and Rajagopal",Kolkata,West Bengal,4.63,Business
+476,"Grewal, Parikh and Saha",Ahmedabad,Gujarat,3.02,Business
+477,Mahajan-Sibal,Kolkata,West Bengal,4.28,Individual
+478,"Mall, Chand and Kalla",Delhi,Delhi,4.15,Individual
+479,Baral-Khare,Delhi,Delhi,3.53,Enterprise
+480,Nath and Sons,Coimbatore,Tamil Nadu,4.71,Business
+481,Saraf-Rau,Bengaluru,Karnataka,4.8,Individual
+482,Buch PLC,Chennai,Tamil Nadu,2.74,Business
+483,Bhattacharyya PLC,Chennai,Tamil Nadu,4.54,Business
+484,Padmanabhan-Dugal,Madurai,Tamil Nadu,4.25,Business
+485,Ratti and Sons,Hyderabad,Telangana,2.96,Business
+486,Pau-Sarna,Bengaluru,Karnataka,4.68,Business
+487,"Hans, Mannan and Krishna",Coimbatore,Tamil Nadu,4.51,Business
+488,Nadkarni-Anand,Madurai,Tamil Nadu,4.98,Business
+489,Golla PLC,Mumbai,Maharashtra,3.05,Individual
+490,Parmer PLC,Delhi,Delhi,4.88,Business
+491,Dani-Chokshi,Pune,Maharashtra,3.29,Business
+492,"Nadkarni, Tak and Bajwa",Ahmedabad,Gujarat,3.67,Business
+493,Karan-Thakur,Hyderabad,Telangana,3.82,Enterprise
+494,Dyal Ltd,Hyderabad,Telangana,3.97,Individual
+495,Mangal Ltd,Madurai,Tamil Nadu,3.2,Enterprise
+496,Oza and Sons,Hyderabad,Telangana,4.27,Individual
+497,Memon and Sons,Chennai,Tamil Nadu,3.27,Enterprise
+498,Parmar-Sheth,Madurai,Tamil Nadu,3.29,Business
+499,Dubey-Prakash,Ahmedabad,Gujarat,2.82,Enterprise
+500,Chawla PLC,Pune,Maharashtra,3.32,Enterprise

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DistriQuery-X | Distributed Query Optimizer</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">DQ</div>
+            <div>
+                <h2>DistriQuery-X</h2>
+                <span>INTELLIGENT QUERY SYSTEM</span>
+            </div>
+        </div>
+
+        <div class="nav-heading">WORKSPACE</div>
+
+        <nav>
+            <a href="#overview" class="nav-link active">▦ Dashboard</a>
+            <a href="#query" class="nav-link">⌕ Query Analyzer</a>
+            <a href="#optimization" class="nav-link">◈ Optimization</a>
+            <a href="#execution" class="nav-link">▷ Execution</a>
+            <a href="#performance" class="nav-link">▥ Performance</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="system-status">
+                <span class="status-dot"></span>
+                <div>
+                    <strong>System Online</strong>
+                    <small>PostgreSQL Cluster</small>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                M.Tech Computer Science<br>
+                Karunya Institute of Technology
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <div>
+                <h1>Distributed Query Dashboard</h1>
+                <p>Monitor, analyze and optimize distributed e-commerce queries.</p>
+            </div>
+
+            <div class="topbar-right">
+                <span class="live-indicator">
+                    <span class="status-dot"></span>
+                    LIVE SYSTEM
+                </span>
+                <div class="profile">DQ</div>
+            </div>
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+
+            <div class="section-heading">
+                <div>
+                    <h2>System Overview</h2>
+                    <p>Distributed database cluster health and statistics</p>
+                </div>
+
+                <button class="secondary-btn" id="refreshNodes">
+                    ↻ Refresh Nodes
+                </button>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Database Nodes</span>
+                        <span class="stat-icon blue">▦</span>
+                    </div>
+                    <h2 id="totalNodes">4</h2>
+                    <small>Distributed PostgreSQL nodes</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Online Nodes</span>
+                        <span class="stat-icon green">✓</span>
+                    </div>
+                    <h2 id="onlineNodes">--</h2>
+                    <small>Active database connections</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Average Improvement</span>
+                        <span class="stat-icon purple">↗</span>
+                    </div>
+                    <h2 id="improvement">--</h2>
+                    <small>Controlled 10-run experiment</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Data Reduction</span>
+                        <span class="stat-icon orange">⇣</span>
+                    </div>
+                    <h2 id="dataReduction">--</h2>
+                    <small>Estimated row-payload reduction</small>
+                </div>
+
+            </div>
+
+            <!-- DATABASE NODES -->
+            <div class="content-card">
+                <div class="card-heading">
+                    <div>
+                        <h3>Database Cluster</h3>
+                        <p>Live PostgreSQL connection status</p>
+                    </div>
+                    <span class="small-tag">4 NODES</span>
+                </div>
+
+                <div class="node-grid" id="nodeGrid">
+                    <div class="loading">Loading database nodes...</div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- QUERY ANALYZER -->
+        <section id="query" class="page-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>SQL Query Analyzer</h2>
+                    <p>Analyze queries across distributed database nodes</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+
+                <div class="card-heading">
+                    <div>
+                        <h3>SQL Query Editor</h3>
+                        <p>Enter your distributed e-commerce SQL query</p>
+                    </div>
+                    <span class="small-tag">POSTGRESQL</span>
+                </div>
+
+                <textarea id="sqlQuery" spellcheck="false">SELECT
+    p.product_name,
+    SUM(o.amount) AS revenue,
+    AVG(r.rating) AS avg_rating,
+    SUM(i.stock_quantity) AS available_stock
+FROM orders o
+JOIN products p
+    ON o.product_id = p.product_id
+JOIN reviews r
+    ON p.product_id = r.product_id
+JOIN inventory i
+    ON p.product_id = i.product_id
+WHERE o.region = 'South'
+  AND o.order_date >= '2026-01-01'
+GROUP BY p.product_name
+ORDER BY revenue DESC
+LIMIT 20;</textarea>
+
+                <div class="query-actions">
+                    <span class="editor-hint">SQL · Distributed Query</span>
+                    <button class="primary-btn" id="analyzeBtn">
+                        Analyze Query →
+                    </button>
+                </div>
+
+                <div id="analyzeMessage" class="message"></div>
+
+            </div>
+
+            <div id="analysisResults" class="hidden">
+
+                <div class="content-card">
+                    <div class="card-heading">
+                        <div>
+                            <h3>Query Analysis Results</h3>
+                            <p>Parsed query and distributed node mapping</p>
+                        </div>
+                    </div>
+
+                    <div id="parsedOutput"></div>
+                    <div id="distributionOutput"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OPTIMIZATION -->
+        <section id="optimization" class="page-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Query Optimization</h2>
+                    <p>Compare execution plans and identify the lowest-cost strategy</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="card-heading">
+                    <div>
+                        <h3>Optimization Plans</h3>
+                        <p>Generated by the DistriQuery-X query optimizer</p>
+                    </div>
+                </div>
+
+                <div id="planResults">
+                    <div class="empty-state">
+                        <span>◈</span>
+                        <p>Analyze an SQL query to view optimization plans.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- EXECUTION -->
+        <section id="execution" class="page-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Distributed Execution</h2>
+                    <p>Execute queries across Chennai, Mumbai and Delhi nodes</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+
+                <div class="card-heading">
+                    <div>
+                        <h3>Execute Distributed Query</h3>
+                        <p>Run the cross-node e-commerce analytical query</p>
+                    </div>
+
+                    <span class="small-tag">3 ACTIVE DATA NODES</span>
+                </div>
+
+                <button class="primary-btn" id="executeBtn">
+                    ▶ Execute Query
+                </button>
+
+                <div id="executionMessage" class="message"></div>
+
+                <div id="executionResults" class="hidden">
+
+                    <div class="execution-stats" id="executionStats"></div>
+
+                    <div class="table-wrapper">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Revenue</th>
+                                    <th>Rating</th>
+                                    <th>Available Stock</th>
+                                </tr>
+                            </thead>
+                            <tbody id="productRows"></tbody>
+                        </table>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PERFORMANCE -->
+        <section id="performance" class="page-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Performance Analytics</h2>
+                    <p>Baseline versus optimized query performance</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>Baseline Average</span>
+                    <h2 id="baselineTime">--</h2>
+                    <small>Milliseconds</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Optimized Average</span>
+                    <h2 id="optimizedTime">--</h2>
+                    <small>Milliseconds</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Median Improvement</span>
+                    <h2 id="medianImprovement">--</h2>
+                    <small>10-run experiment</small>
+                </div>
+
+                <div class="stat-card">
+                    <span>Estimated Data Saved</span>
+                    <h2 id="dataSaved">--</h2>
+                    <small>MB of row payload</small>
+                </div>
+
+            </div>
+
+            <div class="content-card">
+                <div class="card-heading">
+                    <div>
+                        <h3>Execution Time Comparison</h3>
+                        <p>Measured baseline and optimized execution times</p>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="card-heading">
+                    <div>
+                        <h3>Recent Query History</h3>
+                        <p>Stored execution records from Hyderabad</p>
+                    </div>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Query Type</th>
+                                <th>Execution Time</th>
+                                <th>Data Transferred</th>
+                                <th>Total Cost</th>
+                                <th>Optimized</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyRows">
+                            <tr>
+                                <td colspan="5">Loading query history...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <span>DistriQuery-X · Intelligent Distributed Query Optimization System</span>
+            <span>Karunya Institute of Technology and Sciences</span>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
